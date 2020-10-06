@@ -13,6 +13,6 @@
 * Server : Express.js TypeScript Socket.io(채팅) Passport.js(구글 로그인)
 * DB : MySQL
 * Deploy : AWS S3 EC2 RDS
-* Design Tool : Figma Gimp
+* Design Tool : Figma
 ***
 ## [Figma 초안](https://www.figma.com/file/d8z570ZY7BUdC6whcEorOR/Travel-story?node-id=3%3A163)
