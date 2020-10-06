@@ -13,8 +13,8 @@
 ***
 ## 사용할 스택
 * OS : ubuntu
-* Client : Next.js TypeScript
-* Server : Express.js TypeScript 
+* Client : Next.js TypeScript Geolocation(구글 Maps 위치정보)
+* Server : Express.js TypeScript Socket.io(채팅) Passport.js(구글 로그인)
 * DB : MySQL
 * Deploy : AWS S3 EC2 RDS
 * Design Tool : Figma Gimp
