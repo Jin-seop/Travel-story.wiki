@@ -14,3 +14,5 @@
 * DB : MySQL
 * Deploy : AWS S3 EC2 RDS
 * Design Tool : Figma Gimp
+***
+## [Figma 초안](https://www.figma.com/file/d8z570ZY7BUdC6whcEorOR/Travel-story?node-id=3%3A163)
