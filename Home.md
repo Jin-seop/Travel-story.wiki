@@ -18,3 +18,4 @@
 ***
 ## [Figma 초안](https://www.figma.com/file/d8z570ZY7BUdC6whcEorOR/Travel-story?node-id=3%3A163)
 ## [API 링크](https://app.gitbook.com/@turn3361/s/travel-story/)
+## [DB 다이어그램](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FtRnGz%2FbtqKhltrxez%2FL8TOcCeYZ0xX7CJRurvH1k%2Fimg.png)
