@@ -1,6 +1,7 @@
 # SR
 ***
 ## 기능
+* 반응형
 * 구글 연동하기
 * 실시간 지역정보 표시 
 * 현재위치에 사진 기록하기
@@ -16,3 +17,4 @@
 * Server : Express.js TypeScript 
 * DB : MySQL
 * Deploy : AWS S3 EC2 RDS
+* Design Tool : Figma
