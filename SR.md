@@ -12,7 +12,7 @@
 * 내 사진보기기능
 ***
 ## 사용할 스택
-* OS : ubunto
+* OS : ubuntu
 * Client : Next.js TypeScript
 * Server : Express.js TypeScript 
 * DB : MySQL
