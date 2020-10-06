@@ -12,8 +12,9 @@
 * 내 사진보기기능
 ***
 ## 사용할 스택
+* OS : ubunto
 * Client : Next.js TypeScript
 * Server : Express.js TypeScript 
 * DB : MySQL
 * Deploy : AWS S3 EC2 RDS
-* Design Tool : Figma
+* Design Tool : Figma Gimp
