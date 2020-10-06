@@ -14,5 +14,7 @@
 * DB : MySQL
 * Deploy : AWS S3 EC2 RDS
 * Design Tool : Figma
+* API : GitBook
 ***
 ## [Figma 초안](https://www.figma.com/file/d8z570ZY7BUdC6whcEorOR/Travel-story?node-id=3%3A163)
+## [API 링크](https://app.gitbook.com/@turn3361/s/travel-story/)
