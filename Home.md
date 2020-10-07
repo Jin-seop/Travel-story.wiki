@@ -10,8 +10,8 @@
 ## 사용할 스택
 * OS : ubuntu
 * Client : Next.js TypeScript Sass
-* Server : Express.js TypeScript Socket.io(채팅) Passport.js(구글 로그인)
-* DB : MySQL Redis
+* Server : Express.js TypeScript Socket.io(채팅) Passport.js(구글 로그인) typeorm
+* DB : MySQL Redis 
 * Deploy : AWS S3(사진저장) EC2(서버) RDS(채팅 데이터저장)
 * Design Tool : Figma
 * API : GitBook
